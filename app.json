@@ -1,0 +1,119 @@
+{
+  "name": "MGB Music Bot",
+  "description": "╰┈ᴹᴳᴮ┈➤ ᴍᴜꜱɪᴄʙᴏᴛ — Telegram VC Music & AI Bot by @MGB_NOT_FREE_1 with Premium Emojis & Auto Color Buttons.",
+  "repository": "https://github.com/mgbnotfree-creator/MGBMusic",
+  "logo": "https://files.catbox.moe/9kwxtu.png",
+  "keywords": [
+    "telegram",
+    "music",
+    "bot",
+    "vc",
+    "python",
+    "pyrogram",
+    "mgbmusic"
+  ],
+  "env": {
+    "API_ID": {
+      "description": "Your Telegram API_ID from https://my.telegram.org",
+      "required": true
+    },
+    "API_HASH": {
+      "description": "Your Telegram API_HASH from https://my.telegram.org",
+      "required": true
+    },
+    "BOT_TOKEN": {
+      "description": "Your Telegram Bot Token from @BotFather",
+      "required": true
+    },
+    "STRING_SESSION": {
+      "description": "Pyrogram String Session for Assistant Account",
+      "required": true
+    },
+    "MONGO_DB_URL": {
+      "description": "MongoDB Database URL",
+      "required": true
+    },
+    "OWNER_ID": {
+      "description": "Your Telegram User ID",
+      "required": true
+    },
+    "LOGGER_ID": {
+      "description": "Logger Group/Channel ID",
+      "required": false
+    },
+    "BOT_NAME": {
+      "description": "Your Bot Name",
+      "required": false,
+      "value": "╰┈ᴹᴳᴮ┈➤ ᴍᴜꜱɪᴄʙᴏᴛ"
+    },
+    "BOT_LINK": {
+      "description": "Your Bot Username Link",
+      "required": false,
+      "value": "https://t.me/MGB_MUSIC_VIBES_BOT"
+    },
+    "OWNER_USERNAME": {
+      "description": "Owner Telegram Username",
+      "required": false,
+      "value": "MGB_NOT_FREE_1"
+    },
+    "UPDATES_CHANNEL": {
+      "description": "Updates Channel Link",
+      "required": false,
+      "value": "https://t.me/mgb_coder_96"
+    },
+    "SUPPORT_GROUP": {
+      "description": "Support Group Link",
+      "required": false,
+      "value": "https://t.me/DEVIL_HOUSE_WELLCOM"
+    },
+    "START_PHOTOS": {
+      "description": "Start Image URL",
+      "required": false,
+      "value": "https://graph.org/file/e50ded8572d76cf86256b-5c067cde3b2e25017c.jpg"
+    },
+    "PING_IMG_URL": {
+      "description": "Ping Command Image URL",
+      "required": false,
+      "value": "https://files.catbox.moe/ddzvc0.jpg"
+    },
+    "SESSION_NAME": {
+      "description": "Pyrogram Session Name",
+      "required": false,
+      "value": "MGBMusic"
+    },
+    "PORT": {
+      "description": "Port Number",
+      "required": false,
+      "value": "10000"
+    },
+    "MAX_DURATION_SECONDS": {
+      "description": "Maximum Song Duration Limit",
+      "required": false,
+      "value": "10800"
+    },
+    "QUEUE_LIMIT": {
+      "description": "Maximum Queue Limit",
+      "required": false,
+      "value": "20"
+    },
+    "COOLDOWN": {
+      "description": "Command Cooldown Time",
+      "required": false,
+      "value": "10"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    },
+    {
+      "url": "https://github.com/jonathanong/heroku-buildpack-ffmpeg-latest.git"
+    }
+  ],
+  "formation": {
+    "worker": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  }
+}
